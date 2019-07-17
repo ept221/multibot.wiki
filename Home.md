@@ -6,7 +6,7 @@ Multibot works by loading multiple turtlebots into gazebo each inside their own 
 
 ### Launch File Structure
 
-The main launch file is `start.launch`. It is responsible for loading all other launch files and starting the rviz node. First, `start.launch` includes `world.launch` which creates the Gazebo world, and then includes one or more `single.launch` files to spawn a robot into the world. Finally, `start.launch` runs an rviz node to visualize the system. All major components of each `single.launch` file are wrapped in their own unique namespace.
+The main launch file is `start.launch`. It is responsible for loading all other launch files and starting the rviz node. First, `start.launch` includes `world.launch` which creates the Gazebo world, and then includes one or more `single.launch` files to spawn robots into the world. Finally, `start.launch` runs an rviz node to visualize the system. Each 'single.launch' creates a turtlebot and pushes it into its own uniquely identifying namespace.
 
 ```
 start
