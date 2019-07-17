@@ -4,6 +4,8 @@ Multibot is a ROS Kinetic package that allows for the simulation of multiple tur
 ## Theory
 Multibot works by loading multiple turtlebots into gazebo each inside their own namespace and with their own unique transform prefix. A common map is shared by the turtlebots so that rviz can properly compute transforms between the bots and display them all simultaneously.
 
+### File Structure
+
 ```
 start
 |
