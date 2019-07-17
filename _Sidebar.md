@@ -1,5 +1,5 @@
 ## Getting Started
-[Introduction](https://github.com/ept221/multibot/wiki)
+[Introduction](https://github.com/ept221/multibot/wiki/Introduction)
 
 [Quick start](https://github.com/ept221/multibot/wiki/theory)
 
