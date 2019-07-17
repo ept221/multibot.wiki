@@ -10,7 +10,11 @@ The main launch file is `start.launch`. It is responsible for loading all other 
 
 ```
 Launch file structure for a system with two robots:
-Files beginning with an * are from external packages and their child launch files are not shown. All other files are local to the multi package, and all share a common directory path: multibot/launch. All extentions to these local files are .launch.
+Files beginning with an * are from external packages
+and their child launch files are not shown. All other
+files are local to the multi package, and all share
+a common directory path: multibot/launch. All extentions
+to these local files are .launch.
 
 start
 |
