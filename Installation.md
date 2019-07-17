@@ -8,5 +8,10 @@ catkin_init_workspace
 ```
 Then clone the multibot repository:
 ```bash
-git clone
+git clone https://github.com/ept221/multibot.git
+```
+
+Next move up a directory and build the package:
+```bash
+catkin_make
 ```
