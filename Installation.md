@@ -13,5 +13,6 @@ git clone https://github.com/ept221/multibot.git
 
 Next move up a directory and build the package:
 ```bash
+cd ..
 catkin_make
 ```
