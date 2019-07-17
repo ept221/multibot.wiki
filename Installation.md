@@ -16,3 +16,7 @@ Next move up a directory and build the package:
 cd ..
 catkin_make
 ```
+finally add this line to your '.bashrc' file to source the package.
+```bash
+source ~/catkin_ws/devel/setup.bash
+```
