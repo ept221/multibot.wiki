@@ -6,7 +6,7 @@ Multibot works by loading multiple turtlebots into gazebo each inside their own 
 
 ## Adjusting Navigation Parameters:
 The parameter .yaml files for amcl, movebase, etc. are located in multibot/include/param. One important change from the default perameters is that in the move_base.launch file, the parameter move_base/DWAPlannerROS/max_rot_vel has been lowered to 1.0 instead of the default 5.0. This was done to pervent the turtlebot from oscillating and moving in loops while traveling to its destination.
-
+> 
 start
 |
 - world
