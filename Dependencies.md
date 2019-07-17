@@ -1,4 +1,4 @@
-## Dependencies
+### Dependencies
 
 This package is dependent on the following ROS packages:
 
