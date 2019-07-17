@@ -12,6 +12,6 @@
 
 ## Configuration
 
-[navigation](https://github.com/ept221/multibot/wiki/Configuring-Navigation)
+[Navigation](https://github.com/ept221/multibot/wiki/Configuring-Navigation)
 
 [rviz](https://github.com/ept221/multibot/wiki/Configuring-rviz)
