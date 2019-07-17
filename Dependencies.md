@@ -1,7 +1,14 @@
 ### Dependencies
 
 This package is dependent on the following ROS packages:
-
+* amcl
 * gazebo_ros
+* map_server
+* move_base
+* nodelet
+* robot_state_publisher
+* rviz
 * turtlebot_bringup
+* turtlebot_description
 * turtlebot_navigation
+* xacro
