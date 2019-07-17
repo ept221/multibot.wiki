@@ -3,6 +3,8 @@
 
 ## Getting Started
 
+[Installation](https://github.com/ept221/multibot/wiki/Installation)
+
 [Quick Start](https://github.com/ept221/multibot/wiki/Quick-Start)
 
 ## Theory
