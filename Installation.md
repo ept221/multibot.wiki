@@ -6,7 +6,7 @@ mkdir -p catkin_ws/src
 cd catkin_ws/src
 catkin_init_workspace
 ```
-Here are we named our workspace catkin_ws, but this choice was arbitrary. Next clone the multibot repository:
+We named our workspace `catkin_ws`, but this choice was arbitrary. Next clone the multibot repository:
 ```bash
 git clone https://github.com/ept221/multibot.git
 ```
