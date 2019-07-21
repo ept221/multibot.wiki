@@ -20,3 +20,10 @@ While rviz can be configured to display multiple robots by simply subscribing to
       Single click: true
       Topic: /clicked_point
 ```
+
+Then add the following lines under the `Tools:` section:
+```yaml
+- Class: rviz/SetGoal
+  Topic: /robot_name/move_base_simple/goal
+```
+Where `robot_name` is the name of the robot you are adding a button for.
