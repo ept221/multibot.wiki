@@ -1,6 +1,6 @@
 ### Configuring rviz
 
-While rviz can be configured to display multiple robots by simply subscribing to additional topics in its control panel, creating new buttons for setting the navigation goals is more complicated. To create an additional navigation goal button, the myRviz.rviz file must be edited. Open the file and find the following section:
+While rviz can be configured to display multiple robots by simply subscribing to additional topics in its control panel, creating new buttons for setting the navigation goals and pose estimates is more complicated. To create these additional buttons, the myRviz.rviz file must be edited. Open the file and find the following section:
 ```yaml
   Tools:
     - Class: rviz/MoveCamera
@@ -23,6 +23,8 @@ While rviz can be configured to display multiple robots by simply subscribing to
 
 Then add the following lines under the `Tools:` section:
 ```yaml
+- Class: rviz/SetInitialPose
+  Topic: /robot_name/initialpose/patch
 - Class: rviz/SetGoal
   Topic: /robot_name/move_base_simple/goal
 ```
