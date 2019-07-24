@@ -1,6 +1,6 @@
 ### Dependencies
 
-This package is dependent on the following ROS packages:
+This package is dependent on the following ROS Kinetic packages:
 * amcl
 * gazebo_ros
 * map_server
