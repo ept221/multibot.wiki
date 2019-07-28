@@ -7,7 +7,7 @@
 
 [Quick Start](https://github.com/ept221/multibot/wiki/Quick-Start)
 
-[Teleop](https://github.com/ept221/multibot/wiki/Keyboard-Teleop) 
+[Keyboard Teleop](https://github.com/ept221/multibot/wiki/Keyboard-Teleop) 
 
 ## Theory
 [Launch File Structure](https://github.com/ept221/multibot/wiki/Launch-File-Structure)
