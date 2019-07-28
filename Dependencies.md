@@ -15,4 +15,5 @@ This package is dependent on the following ROS Kinetic packages:
 * turtlebot_bringup
 * turtlebot_description
 * turtlebot_navigation
+* turtlebot_teleop
 * xacro
