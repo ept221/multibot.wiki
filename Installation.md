@@ -10,6 +10,11 @@ We named our workspace `catkin_ws`, but this choice was arbitrary. Next clone th
 ```bash
 git clone https://github.com/ept221/multibot.git
 ```
+To get a list of top-level dependencies, run: `rospack depends1 multibot`. To view the complete dependency list, run: `rospack depends multibot`. To install all required dependencies, run: 
+```
+rosdep update
+rosdep install multibot
+```
 
 Then move up a directory and build the package:
 ```bash
